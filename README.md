@@ -2,6 +2,8 @@
 
 Blinks the on-board LED of an STM32F103C8 "Blue Pill" board by writing directly to the microcontroller's registers. No HAL, no Arduino library, no operating system. Every register address and bit comes from ST's reference manual, RM0008.
 
+A port of this project to the STM32F411 Black Pill is [here](https://github.com/mayowa248/stm32-blackpill-blink-register-level).
+
 ## Hardware
 
 | Part | Details |
